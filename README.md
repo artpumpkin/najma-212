@@ -107,7 +107,9 @@ To check Arabic vowel marks, install HarfBuzz (`hb-shape`) and run `python sourc
 
 Typeface by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). Original MOROCCO lettering (M, O, R and C) by Fahim Islam ([Instagram](https://www.instagram.com/fah1m_visuals/), [TikTok](https://www.tiktok.com/@fah1m_visuals)). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
 
-AI tools were used to help build this font.
+### AI disclosure
+
+AI coding tools were used throughout this project: OpenAI Codex for the first version, and Claude Code for versions 1.1 to 1.2.1. The letters are drawn with Python code, and these tools wrote most of that code, including letter outlines, spacing, Arabic joining and vowel mark positions. They also helped with testing and documentation. I set the design direction, starting from the star and the MOROCCO lettering, and reviewed the results.
 
 ## License
 
