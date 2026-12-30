@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorn" format="2">
+  <advance width="680"/>
+  <unicode hex="01A1"/>
+  <anchor x="307" y="790" name="top"/>
+  <anchor x="307" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="598" y="637" type="line"/>
+      <point x="629" y="840" type="line"/>
+      <point x="548" y="794" type="line"/>
+      <point x="481" y="757" type="line"/>
+      <point x="411" y="717" type="line"/>
+      <point x="411" y="637" type="line"/>
+    </contour>
+    <contour>
+      <point x="53" y="274" type="line"/>
+      <point x="307" y="0" type="line"/>
+      <point x="561" y="274" type="line"/>
+      <point x="470" y="711" type="line"/>
+      <point x="143" y="711" type="line"/>
+    </contour>
+    <contour>
+      <point x="406" y="644" type="line"/>
+      <point x="478" y="297" type="line"/>
+      <point x="307" y="86" type="line"/>
+      <point x="136" y="297" type="line"/>
+      <point x="208" y="644" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

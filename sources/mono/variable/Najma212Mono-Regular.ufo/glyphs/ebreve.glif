@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ebreve" format="2">
+  <advance width="680"/>
+  <unicode hex="0115"/>
+  <anchor x="340" y="999" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="629" y="147" type="line"/>
+      <point x="611" y="236" type="line"/>
+      <point x="386" y="143" type="line"/>
+      <point x="250" y="297" type="line"/>
+      <point x="609" y="440" type="line"/>
+      <point x="539" y="719" type="line"/>
+      <point x="158" y="719" type="line"/>
+      <point x="51" y="284" type="line"/>
+      <point x="345" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="482" y="485" type="line"/>
+      <point x="162" y="350" type="line"/>
+      <point x="234" y="622" type="line"/>
+      <point x="447" y="622" type="line"/>
+    </contour>
+    <contour>
+      <point x="230" y="795" type="line"/>
+      <point x="451" y="795" type="line"/>
+      <point x="512" y="928" type="line"/>
+      <point x="418" y="928" type="line"/>
+      <point x="379" y="868" type="line"/>
+      <point x="301" y="868" type="line"/>
+      <point x="262" y="928" type="line"/>
+      <point x="169" y="928" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

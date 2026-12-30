@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tbar" format="2">
+  <advance width="680"/>
+  <unicode hex="0167"/>
+  <outline>
+    <contour>
+      <point x="548" y="636" type="line"/>
+      <point x="622" y="719" type="line"/>
+      <point x="355" y="719" type="line"/>
+      <point x="355" y="1000" type="line"/>
+      <point x="238" y="941" type="line"/>
+      <point x="238" y="719" type="line"/>
+      <point x="60" y="719" type="line"/>
+      <point x="60" y="636" type="line"/>
+      <point x="238" y="636" type="line"/>
+      <point x="238" y="454" type="line"/>
+      <point x="84" y="454" type="line"/>
+      <point x="84" y="346" type="line"/>
+      <point x="238" y="346" type="line"/>
+      <point x="238" y="184" type="line"/>
+      <point x="508" y="0" type="line"/>
+      <point x="547" y="0" type="line"/>
+      <point x="626" y="103" type="line"/>
+      <point x="531" y="103" type="line"/>
+      <point x="355" y="229" type="line"/>
+      <point x="355" y="346" type="line"/>
+      <point x="554" y="346" type="line"/>
+      <point x="554" y="454" type="line"/>
+      <point x="355" y="454" type="line"/>
+      <point x="355" y="636" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

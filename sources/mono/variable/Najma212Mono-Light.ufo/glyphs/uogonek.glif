@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uogonek" format="2">
+  <advance width="680"/>
+  <unicode hex="0173"/>
+  <anchor x="315" y="790" name="top"/>
+  <anchor x="315" y="-251" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="55" y="278" type="line"/>
+      <point x="314" y="25" type="line"/>
+      <point x="486" y="211" type="line"/>
+      <point x="485" y="22" type="line"/>
+      <point x="573" y="22" type="line"/>
+      <point x="573" y="720" type="line"/>
+      <point x="485" y="676" type="line"/>
+      <point x="485" y="301" type="line"/>
+      <point x="315" y="111" type="line"/>
+      <point x="144" y="301" type="line"/>
+      <point x="144" y="720" type="line"/>
+      <point x="55" y="676" type="line"/>
+    </contour>
+    <contour>
+      <point x="387" y="-30" type="line"/>
+      <point x="440" y="-181" type="line"/>
+      <point x="625" y="-181" type="line"/>
+      <point x="625" y="-117" type="line"/>
+      <point x="513" y="-117" type="line"/>
+      <point x="478" y="-40" type="line"/>
+      <point x="573" y="65" type="line"/>
+      <point x="485" y="60" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

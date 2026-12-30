@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nacute" format="2">
+  <advance width="680"/>
+  <unicode hex="0144"/>
+  <anchor x="340" y="1013" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="50" y="0" type="line"/>
+      <point x="216" y="78" type="line"/>
+      <point x="216" y="394" type="line"/>
+      <point x="361" y="555" type="line"/>
+      <point x="464" y="438" type="line"/>
+      <point x="464" y="0" type="line"/>
+      <point x="630" y="78" type="line"/>
+      <point x="630" y="507" type="line"/>
+      <point x="361" y="729" type="line"/>
+      <point x="215" y="584" type="line"/>
+      <point x="216" y="731" type="line"/>
+      <point x="50" y="652" type="line"/>
+    </contour>
+    <contour>
+      <point x="326" y="777" type="line"/>
+      <point x="512" y="944" type="line"/>
+      <point x="290" y="942" type="line"/>
+      <point x="172" y="777" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

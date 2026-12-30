@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="radical" format="2">
+  <advance width="680"/>
+  <unicode hex="221A"/>
+  <outline>
+    <contour>
+      <point x="137" y="495" type="line"/>
+      <point x="275" y="0" type="line"/>
+      <point x="457" y="982" type="line"/>
+      <point x="618" y="982" type="line"/>
+      <point x="618" y="1040" type="line"/>
+      <point x="393" y="1040" type="line"/>
+      <point x="269" y="165" type="line"/>
+      <point x="192" y="574" type="line"/>
+      <point x="62" y="490" type="line"/>
+      <point x="75" y="437" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

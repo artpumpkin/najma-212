@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="partialdiff" format="2">
+  <advance width="680"/>
+  <unicode hex="2202"/>
+  <outline>
+    <contour>
+      <point x="62" y="240" type="line"/>
+      <point x="340" y="0" type="line"/>
+      <point x="618" y="240" type="line"/>
+      <point x="516" y="629" type="line"/>
+      <point x="164" y="629" type="line"/>
+    </contour>
+    <contour>
+      <point x="448" y="546" type="line"/>
+      <point x="519" y="274" type="line"/>
+      <point x="340" y="102" type="line"/>
+      <point x="161" y="274" type="line"/>
+      <point x="232" y="546" type="line"/>
+    </contour>
+    <contour>
+      <point x="485" y="997" type="line"/>
+      <point x="167" y="997" type="line"/>
+      <point x="141" y="913" type="line"/>
+      <point x="411" y="913" type="line"/>
+      <point x="529" y="248" type="line"/>
+      <point x="617" y="248" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

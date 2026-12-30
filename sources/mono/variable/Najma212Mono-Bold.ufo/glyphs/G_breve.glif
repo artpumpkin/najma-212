@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gbreve" format="2">
+  <advance width="680"/>
+  <unicode hex="011E"/>
+  <anchor x="360" y="1291" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="56" y="385" type="line"/>
+      <point x="342" y="0" type="line"/>
+      <point x="624" y="384" type="line"/>
+      <point x="602" y="599" type="line"/>
+      <point x="359" y="599" type="line"/>
+      <point x="315" y="469" type="line"/>
+      <point x="463" y="469" type="line"/>
+      <point x="342" y="219" type="line"/>
+      <point x="234" y="446" type="line"/>
+      <point x="292" y="828" type="line"/>
+      <point x="475" y="828" type="line"/>
+      <point x="534" y="1002" type="line"/>
+      <point x="149" y="1002" type="line"/>
+    </contour>
+    <contour>
+      <point x="254" y="1066" type="line"/>
+      <point x="465" y="1066" type="line"/>
+      <point x="510" y="1221" type="line"/>
+      <point x="371" y="1221" type="line"/>
+      <point x="360" y="1162" type="line"/>
+      <point x="358" y="1162" type="line"/>
+      <point x="347" y="1221" type="line"/>
+      <point x="209" y="1221" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

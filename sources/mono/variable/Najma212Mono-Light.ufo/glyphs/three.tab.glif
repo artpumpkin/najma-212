@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="three.tab" format="2">
+  <advance width="680"/>
+  <outline>
+    <contour>
+      <point x="114" y="915" type="line"/>
+      <point x="469" y="910" type="line"/>
+      <point x="181" y="564" type="line"/>
+      <point x="181" y="480" type="line"/>
+      <point x="478" y="480" type="line"/>
+      <point x="527" y="261" type="line"/>
+      <point x="370" y="80" type="line"/>
+      <point x="114" y="80" type="line"/>
+      <point x="75" y="0" type="line"/>
+      <point x="405" y="0" type="line"/>
+      <point x="609" y="229" type="line"/>
+      <point x="545" y="538" type="line"/>
+      <point x="273" y="544" type="line"/>
+      <point x="586" y="909" type="line"/>
+      <point x="605" y="1000" type="line"/>
+      <point x="74" y="1000" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

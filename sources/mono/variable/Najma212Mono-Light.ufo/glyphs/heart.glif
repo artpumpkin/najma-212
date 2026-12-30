@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heart" format="2">
+  <advance width="680"/>
+  <unicode hex="2665"/>
+  <outline>
+    <contour>
+      <point x="618" y="537" type="line"/>
+      <point x="568" y="863" type="line"/>
+      <point x="414" y="920" type="line"/>
+      <point x="340" y="726" type="line"/>
+      <point x="266" y="920" type="line"/>
+      <point x="112" y="863" type="line"/>
+      <point x="62" y="537" type="line"/>
+      <point x="340" y="20" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

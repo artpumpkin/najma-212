@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Scedilla" format="2">
+  <advance width="680"/>
+  <unicode hex="015E"/>
+  <anchor x="340" y="1070" name="top"/>
+  <anchor x="340" y="-297" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="65" y="699" type="line"/>
+      <point x="91" y="621" type="line"/>
+      <point x="485" y="428" type="line"/>
+      <point x="525" y="228" type="line"/>
+      <point x="428" y="114" type="line"/>
+      <point x="126" y="114" type="line"/>
+      <point x="86" y="27" type="line"/>
+      <point x="470" y="27" type="line"/>
+      <point x="615" y="195" type="line"/>
+      <point x="553" y="487" type="line"/>
+      <point x="147" y="688" type="line"/>
+      <point x="196" y="913" type="line"/>
+      <point x="536" y="913" type="line"/>
+      <point x="576" y="1000" type="line"/>
+      <point x="128" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="270" y="-48" type="line"/>
+      <point x="329" y="-103" type="line"/>
+      <point x="286" y="-183" type="line"/>
+      <point x="214" y="-183" type="line"/>
+      <point x="214" y="-227" type="line"/>
+      <point x="325" y="-227" type="line"/>
+      <point x="397" y="-91" type="line"/>
+      <point x="327" y="-23" type="line"/>
+      <point x="327" y="55" type="line"/>
+      <point x="270" y="55" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

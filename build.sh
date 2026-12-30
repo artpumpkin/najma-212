@@ -16,3 +16,4 @@ flat=[n for n in a.keys() if n not in parts and xy(a[n])!=xy(b[n]) and not v.get
 if flat:raise SystemExit(f'No weight variation in: {flat}')
 print('All weights present')
 CHECK
+python3 sources/mono/build_mono.py

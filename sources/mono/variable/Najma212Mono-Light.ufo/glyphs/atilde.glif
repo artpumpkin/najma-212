@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="atilde" format="2">
+  <advance width="680"/>
+  <unicode hex="00E3"/>
+  <anchor x="378" y="1027" name="top"/>
+  <anchor x="338" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="542" y="182" type="line"/>
+      <point x="542" y="0" type="line"/>
+      <point x="627" y="0" type="line"/>
+      <point x="627" y="708" type="line"/>
+      <point x="157" y="708" type="line"/>
+      <point x="52" y="279" type="line"/>
+      <point x="341" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="533" y="634" type="line"/>
+      <point x="533" y="276" type="line"/>
+      <point x="339" y="73" type="line"/>
+      <point x="139" y="309" type="line"/>
+      <point x="220" y="634" type="line"/>
+    </contour>
+    <contour>
+      <point x="187" y="818" type="line"/>
+      <point x="289" y="868" type="line"/>
+      <point x="462" y="807" type="line"/>
+      <point x="570" y="878" type="line"/>
+      <point x="570" y="943" type="line"/>
+      <point x="473" y="894" type="line"/>
+      <point x="303" y="956" type="line"/>
+      <point x="187" y="885" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

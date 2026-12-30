@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresis" format="2">
+  <advance width="680"/>
+  <unicode hex="00FC"/>
+  <anchor x="340" y="1008" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="48" y="253" type="line"/>
+      <point x="341" y="0" type="line"/>
+      <point x="464" y="130" type="line"/>
+      <point x="463" y="4" type="line"/>
+      <point x="632" y="4" type="line"/>
+      <point x="632" y="732" type="line"/>
+      <point x="463" y="652" type="line"/>
+      <point x="463" y="312" type="line"/>
+      <point x="340" y="178" type="line"/>
+      <point x="217" y="312" type="line"/>
+      <point x="217" y="732" type="line"/>
+      <point x="48" y="652" type="line"/>
+    </contour>
+    <contour>
+      <point x="242" y="771" type="line"/>
+      <point x="329" y="835" type="line"/>
+      <point x="303" y="939" type="line"/>
+      <point x="181" y="939" type="line"/>
+      <point x="156" y="835" type="line"/>
+    </contour>
+    <contour>
+      <point x="438" y="771" type="line"/>
+      <point x="524" y="835" type="line"/>
+      <point x="499" y="939" type="line"/>
+      <point x="377" y="939" type="line"/>
+      <point x="351" y="835" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dollar" format="2">
+  <advance width="680"/>
+  <unicode hex="0024"/>
+  <outline>
+    <contour>
+      <point x="69" y="674" type="line"/>
+      <point x="99" y="573" type="line"/>
+      <point x="425" y="390" type="line"/>
+      <point x="451" y="241" type="line"/>
+      <point x="390" y="153" type="line"/>
+      <point x="132" y="153" type="line"/>
+      <point x="71" y="2" type="line"/>
+      <point x="470" y="2" type="line"/>
+      <point x="611" y="183" type="line"/>
+      <point x="552" y="503" type="line"/>
+      <point x="223" y="690" type="line"/>
+      <point x="252" y="847" type="line"/>
+      <point x="531" y="847" type="line"/>
+      <point x="592" y="998" type="line"/>
+      <point x="129" y="998" type="line"/>
+    </contour>
+    <contour>
+      <point x="277" y="1130" type="line"/>
+      <point x="277" y="964" type="line"/>
+      <point x="396" y="964" type="line"/>
+      <point x="396" y="1130" type="line"/>
+    </contour>
+    <contour>
+      <point x="277" y="36" type="line"/>
+      <point x="277" y="-130" type="line"/>
+      <point x="396" y="-130" type="line"/>
+      <point x="396" y="36" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

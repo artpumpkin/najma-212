@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="question" format="2">
+  <advance width="680"/>
+  <unicode hex="003F"/>
+  <outline>
+    <contour>
+      <point x="478" y="729" type="line"/>
+      <point x="212" y="460" type="line"/>
+      <point x="212" y="358" type="line"/>
+      <point x="326" y="405" type="line"/>
+      <point x="617" y="689" type="line"/>
+      <point x="548" y="996" type="line"/>
+      <point x="129" y="996" type="line"/>
+      <point x="63" y="873" type="line"/>
+      <point x="447" y="873" type="line"/>
+    </contour>
+    <contour>
+      <point x="258" y="-6" type="line"/>
+      <point x="337" y="54" type="line"/>
+      <point x="312" y="152" type="line"/>
+      <point x="204" y="152" type="line"/>
+      <point x="180" y="54" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

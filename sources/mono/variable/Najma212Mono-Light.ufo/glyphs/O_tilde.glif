@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Otilde" format="2">
+  <advance width="680"/>
+  <unicode hex="00D5"/>
+  <anchor x="362" y="1307" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="59" y="378" type="line"/>
+      <point x="340" y="0" type="line"/>
+      <point x="621" y="378" type="line"/>
+      <point x="521" y="987" type="line"/>
+      <point x="159" y="987" type="line"/>
+    </contour>
+    <contour>
+      <point x="451" y="902" type="line"/>
+      <point x="531" y="408" type="line"/>
+      <point x="340" y="104" type="line"/>
+      <point x="149" y="408" type="line"/>
+      <point x="229" y="902" type="line"/>
+    </contour>
+    <contour>
+      <point x="222" y="1113" type="line"/>
+      <point x="313" y="1161" type="line"/>
+      <point x="429" y="1099" type="line"/>
+      <point x="502" y="1167" type="line"/>
+      <point x="502" y="1220" type="line"/>
+      <point x="416" y="1174" type="line"/>
+      <point x="301" y="1236" type="line"/>
+      <point x="222" y="1167" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

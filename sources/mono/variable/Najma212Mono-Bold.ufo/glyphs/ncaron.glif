@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncaron" format="2">
+  <advance width="680"/>
+  <unicode hex="0148"/>
+  <anchor x="340" y="1012" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="49" y="0" type="line"/>
+      <point x="216" y="79" type="line"/>
+      <point x="216" y="394" type="line"/>
+      <point x="361" y="554" type="line"/>
+      <point x="464" y="438" type="line"/>
+      <point x="464" y="0" type="line"/>
+      <point x="631" y="79" type="line"/>
+      <point x="631" y="507" type="line"/>
+      <point x="361" y="729" type="line"/>
+      <point x="216" y="586" type="line"/>
+      <point x="216" y="731" type="line"/>
+      <point x="49" y="652" type="line"/>
+    </contour>
+    <contour>
+      <point x="262" y="775" type="line"/>
+      <point x="418" y="775" type="line"/>
+      <point x="547" y="942" type="line"/>
+      <point x="389" y="942" type="line"/>
+      <point x="340" y="877" type="line"/>
+      <point x="291" y="942" type="line"/>
+      <point x="133" y="942" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>
