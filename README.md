@@ -1,83 +1,51 @@
+<div align="center">
 
-# Najma 212
-
-<img width="2560" height="1280" alt="01-banner" src="documentation/01-banner.png" />
-
-<img width="2560" height="1280" alt="05-arabic-banner" src="documentation/05-arabic-banner.png" />
-
+<img src="documentation/najma-212.svg" alt="Najma 212" width="420">
 
 **One star. Four letters. A whole typeface.**
 
-Najma 212 is a Moroccan variable display typeface inspired by the star on the national flag. It began with four letters drawn from that star (M, O, R and C) and grew into a family for Latin, Arabic and Tifinagh, the script of Amazigh.
+[Website](https://najma.lachkar.me) · [Try it](https://najma.lachkar.me/#tester) · [Glyphs](https://najma.lachkar.me/#glyphs) · [Specimen PDF](https://najma.lachkar.me/assets/Najma-212.pdf) · [Download](#install)
 
-*Najma* means “star” in Arabic, and *212* is Morocco’s dialling code. With sharp angles, pointed terminals and weights from 300 to 700, it is made for posters, headlines, logos and anything else that should feel unmistakably Moroccan.
+</div>
 
-[Try the typeface](https://najma.lachkar.me/#tester) · [Explore glyphs](https://najma.lachkar.me/#glyphs) · [Website repository](https://github.com/artpumpkin/najma-212-site) · [Specimen PDF](https://najma.lachkar.me/assets/Najma-212.pdf)
+https://github.com/user-attachments/assets/46660f62-3308-457e-b142-07fd25d0e128
 
-## New in version 1.2.2
+Najma 212 is a Moroccan variable display typeface drawn from the star on the national flag. It began with four letters found in that star (M, O, R and C) and grew into a family for Latin, Arabic and Tifinagh, the script of Amazigh.
 
-- The horn of ư and Ư joins the letter cleanly, in every accent and weight. Thanks to Noxdb3 for the report.
-- Every character was checked for strokes that do not join cleanly, at nine weights. Small steps are gone from Ω ₽ ₦ ∂ ð Ƙ Ţ Ḩ ḩ ۴, and bold ج ح خ چ ك ک گ no longer have a spike where they join.
-- The hamza of ۂ and ۓ stands clear of the letter in every weight.
+*Najma* means “star” in Arabic, and *212* is Morocco’s dialling code. It is made for posters, headlines, logos and anything else that should feel unmistakably Moroccan.
 
-## New in version 1.2.1
+- **Three scripts, one family.** 816 characters that share the same angles, points and weights.
+- **Variable weight.** Any weight from 300 to 700, or five ready-made ones from Light to Bold.
+- **Many languages.** Arabic with its vowel marks, Tamazight, Urdu, Persian, Jawi, Vietnamese, Hausa, Yoruba, Bambara and more.
+- **Free and open.** SIL Open Font License, with editable sources.
 
-- Cleaner sources. Accented and dotted letters are built from shared parts, so a change to one letter reaches every version of it. Kerning is in groups.
-- The variable font is 41% smaller: 239 KB instead of 406 KB.
-- Arabic vowel marks attach to a lone tatweel (ـَ), and marks above a letter no longer overlap when one below comes between them.
-- The letters are the same as in version 1.2, and spacing between two letters differs by 10 units at most (0.6% of the letter size).
-
-## New in version 1.2
-
-- Five letters for Malay in Arabic script (Jawi): ڠ ݢ ۏ ڽ ٴ
-- Letters for Hausa, Fulah, Yoruba, Bambara, Dyula and Akan (Twi and Fanti): Ɓɓ Ɗɗ Ƙƙ Ƴƴ Ɲɲ Ɔɔ Ǹǹ ʼ and the mark ◌̩
-- Accents now stack correctly on letters that already carry one, such as ẹ́ and ą̃.
-- Released under the SIL Open Font License, with editable UFO sources.
-- Vietnamese: every letter, including ơ ư ả ế ộ ữ.
-- Urdu: ٹ ڈ ڑ ں ھ ہ ۂ ۃ ے ۓ and the full stop ۔
-- Persian and Urdu digits: ۰۱۲۳۴۵۶۷۸۹
-- Naira, cedi and dong signs: ₦ ₵ ₫
-- The Arabic letter ى now joins to a letter after it.
-- 816 characters. The letters, widths and line height from version 1.1 have not changed, so existing layouts stay the same.
-
-**Updating from version 1.1:** remove the old fonts first. The variable font used to appear in menus as "Najma 212 Variable" and is now "Najma 212", so choose it again in documents that used the old name. Font files moved from `release/` to `fonts/`. Links to the old files still work with the `v1.1` tag in place of `main`.
-
-## New in version 1.1
-
-- Arabic: all letter forms, tachkil (vowel marks), numbers and punctuation, plus پ چ ژ ڤ ڨ ڭ گ.
-- Shorter R, M and W, so stacked lines no longer collide. The long versions are in Stylistic Set 2 (`ss02`), or use the `long` class.
-- A lighter Regular for everyday text, and a new SemiBold at about the weight of the old Regular.
-- Every letter redrawn to sit on the same lines.
-- 34 new symbols, including ₿ ₹ № √ ∑ π ↔ ✓ ♥ and ۞.
-
-Updating from version 1.0 will change how existing designs look, because letter shapes, weights and spacing are different.
+Latest version: 1.2.2. See [what changed](CHANGELOG.md).
 
 ## Weights
 
-<img width="2560" height="1600" alt="02-weights" src="documentation/02-weights.png" />
+<img width="2560" height="1600" alt="The five Latin weights" src="documentation/02-weights.png" />
 
-<img width="2560" height="1600" alt="06-arabic-weights" src="documentation/06-arabic-weights.png" />
-
+<img width="2560" height="1600" alt="The five Arabic weights" src="documentation/06-arabic-weights.png" />
 
 ## Characters
 
 ### Latin
 
-<img width="2560" height="1600" alt="03-latin" src="documentation/03-latin.png" />
+<img width="2560" height="1280" alt="Najma 212 poster with the word Morocco" src="documentation/01-banner.png" />
 
+<img width="2560" height="1600" alt="Latin letters and digits" src="documentation/03-latin.png" />
 
 ### Arabic
 
-<img width="2560" height="1600" alt="07-arabic-alphabet" src="documentation/07-arabic-alphabet.png" />
+<img width="2560" height="1280" alt="Najma 212 poster in Arabic" src="documentation/05-arabic-banner.png" />
 
+<img width="2560" height="1600" alt="Arabic alphabet" src="documentation/07-arabic-alphabet.png" />
 
-<img width="2560" height="1600" alt="08-arabic-harakat" src="documentation/08-arabic-harakat.png" />
-
-
+<img width="2560" height="1600" alt="Arabic vowel marks" src="documentation/08-arabic-harakat.png" />
 
 ### Tifinagh
 
-<img width="2560" height="1600" alt="04-tifinagh" src="documentation/04-tifinagh.png" />
+<img width="2560" height="1600" alt="Tifinagh letters" src="documentation/04-tifinagh.png" />
 
 ## Install
 
@@ -111,7 +79,7 @@ To check Arabic vowel marks, install HarfBuzz (`hb-shape`) and run `python sourc
 
 ## Credits
 
-Typeface by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). Original MOROCCO lettering (M, O, R and C) by Fahim Islam ([Instagram](https://www.instagram.com/fah1m_visuals/), [TikTok](https://www.tiktok.com/@fah1m_visuals)). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
+Typeface by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). Original MOROCCO lettering (M, O, R and C) by Fahim Islam ([Instagram](https://www.instagram.com/fah1m_visuals/), [TikTok](https://www.tiktok.com/@fah1m_visuals)). [Website repository](https://github.com/artpumpkin/najma-212-site). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
 
 ### AI disclosure
 
