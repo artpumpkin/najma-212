@@ -8,7 +8,7 @@
 
 </div>
 
-https://github.com/user-attachments/assets/46660f62-3308-457e-b142-07fd25d0e128
+https://github.com/user-attachments/assets/c1ae4cc8-d529-4ecb-810a-8ca7f48dfcbb
 
 Najma 212 is a Moroccan variable display typeface drawn from the star on the national flag. It began with four letters found in that star (M, O, R and C) and grew into a family for Latin, Arabic and Tifinagh, the script of Amazigh.
 
@@ -83,7 +83,7 @@ Typeface by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). Origi
 
 ### AI disclosure
 
-AI coding tools were used throughout this project: OpenAI Codex for the first version, and Claude Code for versions 1.1 to 1.2.2. The letters are drawn with Python code, and these tools wrote most of that code, including letter outlines, spacing, Arabic joining and vowel mark positions. They also helped with testing and documentation. I set the design direction, starting from the star and the MOROCCO lettering, and reviewed the results.
+AI coding tools were used throughout this project: OpenAI Codex for the first version, and Claude Code for versions 1.1 to 1.2.2. The letters are drawn with Python code, and these tools wrote most of that code, including letter outlines, spacing, Arabic joining and vowel mark positions. They also helped with testing and documentation. The music in the film at the top of this page was made with ElevenLabs. I set the design direction, starting from the star and the MOROCCO lettering, and reviewed the results.
 
 ## License
 
